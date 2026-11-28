@@ -26,7 +26,7 @@
 
 <a href="https://kurogrid.github.io/neondeck/"><img src="./neondeck-logo-dark.png" alt="NEONDECK: cyberpunk new tab" width="420"></a>
 
-**NEONDECK** · a cyberpunk HUD new tab for Firefox and Chrome: big clock, multi-engine search, netlinks and a widget panel. `1.1.3 stable`
+**NEONDECK** · a cyberpunk HUD new tab for Firefox and Chrome: big clock, multi-engine search, netlinks and a widget panel. `1.1.4 stable`
 
 [**Add to Firefox**](https://addons.mozilla.org/firefox/addon/neondeck/) · [Website](https://kurogrid.github.io/neondeck/) · [Source](https://github.com/Kurogrid/neondeck-extension) · [Chrome / manual install](https://github.com/Kurogrid/neondeck-extension/releases) · [Privacy](https://kurogrid.github.io/neondeck/privacy)
 
